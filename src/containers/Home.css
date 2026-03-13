@@ -1,0 +1,198 @@
+.home-container {
+    overflow: hidden;
+    /* background-color: aquamarine; */
+}
+.home-header {
+    position: relative;
+    left: 0px;
+    right: 0px;
+    top: 0px;
+    height: 80px;
+    background-color: bisque;
+}
+.home-content {
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+.platform-item {
+    
+    padding: 10px 12px 9px 12px;
+    background-color: white;
+    border: 1px solid var(--gray-200);
+    border-radius: 5px;
+    height: unset;
+    min-width: 30px;
+    min-height: 45px;
+    margin: 0px 10px 10px 0px;
+    overflow: auto;
+    background-color: var(--gray-50);
+
+    cursor: pointer;
+}
+.selected {
+    border-color: #3E88E8;
+}
+
+
+/* RESYNC */
+
+
+.resync {
+    background-color: rgba(255, 255, 255, 0);
+    width: 26px;
+    height: 26px;
+    position: relative;
+}
+.resync .lente {
+    display: block;
+    position: absolute;
+    top: 0px;
+    /* right: 0px; */
+    /* bottom: 0px; */
+    left: 0px;
+    width: 26px;
+    height: 26px;
+}
+.resync .default {
+    opacity: 1;
+    display: block;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    bottom: 0px;
+    left: 0px;
+}
+.resync .hover {
+    display: block;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    bottom: 0px;
+    left: 0px;
+}
+.resync:hover .default {
+    opacity: 0;
+}
+
+
+/* PREVIEW */
+
+
+.preview {
+    background-color: rgba(255, 255, 255, 0);
+    width: 26px;
+    height: 26px;
+    position: relative;
+}
+.preview .lente {
+    display: block;
+    position: absolute;
+    top: 0px;
+    /* right: 0px; */
+    /* bottom: 0px; */
+    left: 0px;
+    width: 26px;
+    height: 26px;
+}
+.preview .default {
+    opacity: 1;
+    display: block;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    bottom: 0px;
+    left: 0px;
+}
+.preview .hover {
+    display: block;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    bottom: 0px;
+    left: 0px;
+}
+.preview:hover .default {
+    opacity: 0;
+}
+
+
+/* LOCKED */
+
+
+.locked {
+    background-color: rgba(255, 255, 255, 0);
+    width: 26px;
+    height: 26px;
+    position: relative;
+}
+.locked .lente {
+    display: block;
+    position: absolute;
+    top: 0px;
+    /* right: 0px; */
+    /* bottom: 0px; */
+    left: 0px;
+    width: 26px;
+    height: 26px;
+}
+.locked .default {
+    opacity: 1;
+    display: block;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    bottom: 0px;
+    left: 0px;
+}
+.locked .hover {
+    display: block;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    bottom: 0px;
+    left: 0px;
+}
+.locked:hover .default {
+    opacity: 0;
+}
+
+
+/* FINISH */
+
+
+.finish {
+    background-color: rgba(255, 255, 255, 0);
+    width: 26px;
+    height: 26px;
+    position: relative;
+}
+.finish .lente {
+    display: block;
+    position: absolute;
+    top: 0px;
+    /* right: 0px; */
+    /* bottom: 0px; */
+    left: 0px;
+    width: 26px;
+    height: 26px;
+}
+.finish .default {
+    opacity: 1;
+    display: block;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    bottom: 0px;
+    left: 0px;
+}
+.finish .hover {
+    display: block;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    bottom: 0px;
+    left: 0px;
+}
+.finish:hover .default {
+    opacity: 0;
+}

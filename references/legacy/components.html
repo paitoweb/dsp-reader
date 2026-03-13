@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="container">teste</div>
+
+    <script>
+
+        window.onload = () => {
+            document.querySelector('#container').innerHTML = 'merda foi'
+
+            setTimeout(() => {
+                let custom = new CustomEvent('webview-loaded', {
+                    detail: {
+                        foi: true
+                    }
+                })
+                window.dispatchEvent(custom)
+                document.dispatchEvent(custom)
+
+                window.postMessage('webview-loaded', '*')
+                document.postMessage('webview-loaded', '*')
+                document.querySelector('#container').innerHTML = 'disparado'
+                // window.parent.console.log('teste')
+                document.querySelector('#container').innerHTML = window.parent.parent.console
+                window.parent.console.log('xxxxx')
+                window.parent.parent.console.log('xxxxx')
+                window.parent.parent.parent.console.log('xxxxx')
+                window.parent.parent.parent.parent.console.log('xxxxx')
+            }, 3000);
+        }
+
+    </script>
+</body>
+
+</html>

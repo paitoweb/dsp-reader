@@ -1,0 +1,19 @@
+.dialog-create-tiles-container {
+    position: relative;
+    left: 0px;
+    width: 146px;
+    top: 0px;
+    height: 146px;
+}
+.dialog-create-tiles-tile-bg {
+    position: absolute;
+    left: 0px;
+    width: 30px;
+    top: 0px;
+    height: 30px;
+    background-color: var(--blue-400);
+}
+.dialog-create-tiles-tile {
+    margin-right: 2px;
+    margin-bottom: 2px;
+}

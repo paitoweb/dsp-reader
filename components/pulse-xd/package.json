@@ -1,0 +1,15 @@
+{
+  "name": "@bit/paitoweb.pulse.pulse-xd",
+  "version": "1.3.1",
+  "homepage": "https://bit.dev/paitoweb/pulse/pulse-xd",
+  "main": "index.js",
+  "dependencies": {
+    "base64-arraybuffer": "^0.2.0"
+  },
+  "devDependencies": {},
+  "peerDependencies": {},
+  "license": "SEE LICENSE IN LICENSE",
+  "bit": {
+    "env": {}
+  }
+}

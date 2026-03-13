@@ -1,0 +1,311 @@
+.code {
+    width: 100%;
+    padding: 0px 8px 0px 8px;
+    background-color: white;
+    border: 1px solid #F4F6F9;
+    /* flex: 1; */
+    /* background-color: blueviolet; */
+}
+.code * {
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+
+    /* background-color: blueviolet; */
+}
+
+/** 
+@note ––––– CODE CONTENT 
+**/
+
+.code .code-content {
+    width: 100%;
+    /* height: auto; */
+    /* background-color: #F5F7F9; */
+    background-color: #F4F6F9;
+    /* border: 1px solid #CED4E6; */
+    padding: 8px;
+    border-radius: 5px;
+    /* margin: 12px 0px 12px 0px; */
+    line-height: 24px;
+    overflow: hidden;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+.code .code-content-black {
+    color: #2D2D2D;
+    font-size: 12px;
+    font-weight: 300;
+}
+.code .code-content-green {
+    color: #7C8C20;
+}
+.code .code-content-blue {
+    color: #387EC8;
+}
+.code .code-content-orange {
+    color: #A6801F;
+}
+.code .code-content-cyan {
+    color: #42948D;
+}
+.code .code-content-transparent {
+    color: transparent;
+}
+.code .code-content-inline {
+    color: #B23446;
+    background-color: #F7F0F2;
+    /* border: 1px solid #B23446; */
+    padding: 5px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-family: inherit;
+}
+
+/** 
+@note ––––– LIST 
+**/
+
+.code ul {
+    padding: 0px;
+    margin: 0px 0px 18px 0px;
+}
+.code ol {
+    padding: 0px;
+    margin: 0px 0px 18px 0px;
+}
+.code ul li {
+    line-height: 18px;
+    margin: 8px 0px 0px 20px;
+}
+.code ol li {
+    line-height: 18px;
+    margin: 8px 0px 0px 20px;
+}
+.code ul li ul {
+    margin-left: 20px;
+    margin-bottom: 0px;
+}
+.code ul li ol {
+    margin-left: 20px;
+    margin-bottom: 0px;
+}
+.code ol li ol {
+    margin-left: 20px;
+    margin-bottom: 0px;
+}
+.code ol li ul {
+    margin-left: 20px;
+    margin-bottom: 0px;
+}
+
+/** 
+@note ––––– TABLE 
+**/
+
+.code-table {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 100%;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    overflow: hidden;
+}
+.code-table * {
+    margin: 0px;
+    padding: 0px;
+}
+.code-table .code-table-thead {
+    position: relative;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    background-color: #F4F6F9;
+}
+.code-table-thead:after {
+    position: absolute;
+    left: 0px;
+    right: 0px;
+    bottom: 0px;
+    content: "";
+    /* width: 100%; */
+    height: 2px;
+    background-color: #CED4E6;
+    margin: 0px;
+    padding: 0px;
+}
+.code-table-tr {
+    position: relative;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    /* background-color: pink; */
+}
+.code-table-tr:after {
+    position: absolute;
+    left: 0px;
+    right: 0px;
+    bottom: 0px;
+    content: "";
+    /* width: 100%; */
+    height: 1px;
+    background-color: #CED4E6;
+    margin: 0px;
+    padding: 0px;
+}
+.code-table-tr:nth-child(even) { 
+    background-color: #F4F6F9;
+}
+.code-table-thead .code-table-tr .code-table-th {
+    flex: 1;
+    font-weight: 700;
+}
+.code-table .code-table-tbody {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+.code-table-th {
+    flex: 1;
+    padding: 8px;
+}
+.code-table-td {
+    flex: 1;
+    padding: 8px;
+}
+.code-table-align-right {
+    text-align: right;
+}
+
+/** 
+@note ––––– SUPERSCRIPT
+**/
+
+.code .code-sup {
+    display: inline-block;
+    font-size: 9px;
+    margin: 0px;
+    padding: 0px;
+}
+
+/** 
+@note ––––– SUBSCRIPT
+**/
+
+.code .code-sub {
+    display: inline-block;
+    font-size: 9px;
+    margin: 0px 0px -8px 0px;
+    padding: 0px;
+}
+
+/** 
+@note ––––– INSERTED
+**/
+
+.code .code-inserted {
+    text-decoration: underline;
+}
+
+/** 
+@note ––––– MARKED
+**/
+
+.code .code-marked {
+    background-color: #FFFF3B;
+}
+
+/** 
+@note ––––– IMG
+**/
+
+.code img {
+    width: 100%;
+    flex: 1;
+    height: auto;
+}
+/** 
+@note ––––– FOOTNOTE
+**/
+
+.code .code-footnote {
+    color: #387EC8;
+    font-weight: 700;
+}
+
+/** 
+@note ––––– EM (ITALIC)
+**/
+
+.code .code-em {
+    font-style: italic;
+}
+
+/** 
+@note ––––– DEL (LINE THROUGH)
+**/
+
+.code .code-del {
+    position: relative;
+    text-decoration: none;
+}
+.code .code-del::after {
+    content: "";
+    position: absolute;
+    top: 55%;
+    left: 0px;
+    width: 100%;
+    height: 1px;
+    background-color: #6e6e6e;
+    /* border-bottom: 1px solid inherit; */
+}
+
+/** 
+@note ––––– BLOCKQUOTE
+**/
+
+.code .code-blockquote {
+    position: relative;
+    /* border-left: solid 3px #ffffff; */
+    padding: 5px 5px 5px 10px;
+    margin: 0px;
+    font-size: 12px;
+    font-style: italic;
+    line-height: 18px;
+}
+.code .code-blockquote::after {
+    content: "";
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    height: 100%;
+    width: 3px;
+    background-color: #CED4E6;
+}
+/* .code br {
+    margin: 2px;
+
+    background-color: aqua;
+}
+.code code {
+    background-color: #F5F7F9;
+    padding: 8px;
+    border-radius: 5px;
+    margin: 12px 0px 12px 0px;
+}
+.code pre {
+    margin: 12px 0px 12px 0px;
+} */

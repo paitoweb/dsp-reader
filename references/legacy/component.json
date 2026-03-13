@@ -1,0 +1,1562 @@
+{
+    "name": "component",
+    "instanceName": "component",
+    "originalInstanceName": "component",
+    "elemPath": "component",
+    "main": true,
+    "type": "Component",
+    "subType": "",
+    "tag": "",
+    "_id": "020b7882-a94c-44b7-8994-0806845e417b",
+    "layoutBase": "anchor",
+    "order": 0,
+    "layerOrder": 0,
+    "layerOrderPath": "0",
+    "children":
+    [
+        {
+            "name": "Retângulo 97",
+            "instanceName": "retangulo97",
+            "originalInstanceName": "retangulo97",
+            "elemPath": "component::retangulo97",
+            "_id": "bccac1f9-b826-4898-b080-19b739b3e885",
+            "layerOrder": 0,
+            "layerOrderPath": "0-0",
+            "query": "",
+            "children":
+            [
+
+            ],
+            "code":
+            {
+
+            },
+            "type": "Box",
+            "subType": "",
+            "tag": "",
+            "props":
+            {
+                "xd":
+                {
+                    "name": "Retângulo 97",
+                    "layerOrder": 0,
+                    "layerOrderPath": "0-0",
+                    "guid": "bccac1f9-b826-4898-b080-19b739b3e885",
+                    "type": "Rectangle",
+                    "locked": false,
+                    "visible": true,
+                    "rotation": 0,
+                    "opacity": 0,
+                    "boundsInParent":
+                    {
+                        "x": 0.000000059604645,
+                        "y": -0.000001847743988,
+                        "width": 63.83496856689453,
+                        "height": 63.769248962402344
+                    },
+                    "localBounds":
+                    {
+                        "x": 0,
+                        "y": 0,
+                        "width": 63.83496856689453,
+                        "height": 63.769248962402344
+                    },
+                    "globalBounds":
+                    {
+                        "x": 6656,
+                        "y": -2584,
+                        "width": 63.8349609375,
+                        "height": 63.769287109375
+                    },
+                    "globalDrawBounds":
+                    {
+                        "x": 6656,
+                        "y": -2584,
+                        "width": 63.8349609375,
+                        "height": 63.769287109375
+                    },
+                    "topLeftInParent":
+                    {
+                        "x": 0.000000059604645,
+                        "y": -0.000001847743988
+                    },
+                    "translation":
+                    {
+                        "x": 0.000000059604645,
+                        "y": -0.000001847743988
+                    },
+                    "localCenterPoint":
+                    {
+                        "x": 31.917484283447266,
+                        "y": 31.884624481201172
+                    },
+                    "fillType": "color",
+                    "fill":
+                    {
+                        "a": 255,
+                        "r": 177,
+                        "g": 194,
+                        "b": 204
+                    },
+                    "fillEnabled": true,
+                    "stroke":
+                    {
+                        "a": 255,
+                        "r": 112,
+                        "g": 112,
+                        "b": 112
+                    },
+                    "strokeWidth": 1,
+                    "strokePosition": "inside",
+                    "strokeEndCaps": "butt",
+                    "strokeEnabled": false,
+                    "cornerRadii":
+                    {
+                        "topLeft": 0,
+                        "topRight": 0,
+                        "bottomLeft": 0,
+                        "bottomRight": 0
+                    },
+                    "instanceName": "retangulo97",
+                    "originalInstanceName": "retangulo97",
+                    "elemPath": "component::retangulo97",
+                    "x": 0,
+                    "y": 0
+                },
+                "x": 0,
+                "y": 0,
+                "position": "absolute",
+                "boxSizing": "content-box",
+                "visible": true,
+                "fixedWidth": true,
+                "fixedHeight": true,
+                "fixedLeft": true,
+                "fixedTop": true,
+                "fixedRight": false,
+                "fixedBottom": false,
+                "width": "63.83px",
+                "height": "63.77px",
+                "rotation": "0.00",
+                "opacity": 0,
+                "cursor": "default",
+                "marginTop": "0.00px",
+                "marginRight": "0.00px",
+                "marginBottom": "0.00px",
+                "marginLeft": "0.00px",
+                "paddingTop": "0.00px",
+                "paddingRight": "0.00px",
+                "paddingBottom": "0.00px",
+                "paddingLeft": "0.00px",
+                "markedForExport": false,
+                "backgroundColor": "rgba(177, 194, 204, 1)",
+                "borderBottomColor": "rgba(112, 112, 112, 1)",
+                "borderBottomStyle": "none",
+                "borderBottomWidth": "1.00px",
+                "borderLeftColor": "rgba(112, 112, 112, 1)",
+                "borderLeftStyle": "none",
+                "borderLeftWidth": "1.00px",
+                "borderRightColor": "rgba(112, 112, 112, 1)",
+                "borderRightStyle": "none",
+                "borderRightWidth": "1.00px",
+                "borderTopColor": "rgba(112, 112, 112, 1)",
+                "borderTopStyle": "none",
+                "borderTopWidth": "1.00px",
+                "borderTopLeftRadius": "0.00px",
+                "borderTopRightRadius": "0.00px",
+                "borderBottomLeftRadius": "0.00px",
+                "borderBottomRightRadius": "0.00px",
+                "shadowHorizontalSize": "",
+                "shadowVerticalSize": "",
+                "shadowBlur": "",
+                "shadowSpred": "",
+                "shadowColor": "",
+                "displayShadow": false,
+                "blurAmount": "",
+                "blurBrightnessAmount": "",
+                "blurFillOpacity": "",
+                "blurIsBackgroundEffect": "",
+                "displayBlur": false,
+                "gridColumnStart": 1,
+                "gridRowStart": 1,
+                "gridColumnEnd": 11,
+                "gridRowEnd": 10,
+                "widthPercent": "99.73%",
+                "heightPercent": "99.64%",
+                "left": "0.00px",
+                "right": "0.17px",
+                "top": "0.00px",
+                "bottom": "0.23px"
+            }
+        },
+        {
+            "name": "Caminho 104",
+            "instanceName": "caminho104",
+            "originalInstanceName": "caminho104",
+            "elemPath": "component::caminho104",
+            "_id": "96ca44a6-8b26-4df3-99f2-395fa4aaf7db",
+            "layerOrder": 1,
+            "layerOrderPath": "0-1",
+            "query": "",
+            "children":
+            [
+
+            ],
+            "code":
+            {
+
+            },
+            "type": "Path",
+            "subType": "",
+            "tag": "",
+            "props":
+            {
+                "xd":
+                {
+                    "name": "Caminho 104",
+                    "layerOrder": 1,
+                    "layerOrderPath": "0-1",
+                    "guid": "96ca44a6-8b26-4df3-99f2-395fa4aaf7db",
+                    "type": "Path",
+                    "locked": false,
+                    "visible": true,
+                    "rotation": 0,
+                    "opacity": 1,
+                    "boundsInParent":
+                    {
+                        "x": 0.149777412414551,
+                        "y": 18.88035011291504,
+                        "width": 32.22831726074219,
+                        "height": 45.11964797973633
+                    },
+                    "localBounds":
+                    {
+                        "x": 0,
+                        "y": 1,
+                        "width": 32.22831726074219,
+                        "height": 45.11964797973633
+                    },
+                    "globalBounds":
+                    {
+                        "x": 6656.14990234375,
+                        "y": -2565.11962890625,
+                        "width": 32.228515625,
+                        "height": 45.11962890625
+                    },
+                    "globalDrawBounds":
+                    {
+                        "x": 6656.14990234375,
+                        "y": -2565.11962890625,
+                        "width": 32.228515625,
+                        "height": 45.11962890625
+                    },
+                    "topLeftInParent":
+                    {
+                        "x": 0.149777412414551,
+                        "y": 18.88035011291504
+                    },
+                    "translation":
+                    {
+                        "x": 0.149777412414551,
+                        "y": 17.88035011291504
+                    },
+                    "localCenterPoint":
+                    {
+                        "x": 16.114158630371094,
+                        "y": 23.559823989868164
+                    },
+                    "fillType": "color",
+                    "fill":
+                    {
+                        "a": 255,
+                        "r": 126,
+                        "g": 142,
+                        "b": 150
+                    },
+                    "fillEnabled": true,
+                    "stroke":
+                    {
+                        "a": 255,
+                        "r": 112,
+                        "g": 112,
+                        "b": 112
+                    },
+                    "strokeWidth": 1,
+                    "strokePosition": "inside",
+                    "strokeEndCaps": "butt",
+                    "strokeEnabled": false,
+                    "pathData": "path-data-8cfc7f90-8b8e-433b-99ed-7377fa98d762",
+                    "instanceName": "caminho104",
+                    "originalInstanceName": "caminho104",
+                    "elemPath": "component::caminho104",
+                    "x": 0.14990234375,
+                    "y": 18.88037109375
+                },
+                "x": 0.14990234375,
+                "y": 18.88037109375,
+                "position": "absolute",
+                "boxSizing": "content-box",
+                "visible": true,
+                "fixedWidth": true,
+                "fixedHeight": true,
+                "fixedLeft": true,
+                "fixedTop": true,
+                "fixedRight": false,
+                "fixedBottom": false,
+                "width": "32.23px",
+                "height": "45.12px",
+                "rotation": "0.00",
+                "opacity": 1,
+                "cursor": "default",
+                "marginTop": "0.00px",
+                "marginRight": "0.00px",
+                "marginBottom": "0.00px",
+                "marginLeft": "0.00px",
+                "paddingTop": "0.00px",
+                "paddingRight": "0.00px",
+                "paddingBottom": "0.00px",
+                "paddingLeft": "0.00px",
+                "markedForExport": false,
+                "fill": "rgba(126, 142, 150, 1)",
+                "pathData": "path-data-8cfc7f90-8b8e-433b-99ed-7377fa98d762",
+                "viewBox": "0 1 32.228515625 45.11962890625",
+                "stroke": "rgba(112, 112, 112, 1)",
+                "strokeStyle": "none",
+                "strokeWidth": "1.00px",
+                "shadowHorizontalSize": "",
+                "shadowVerticalSize": "",
+                "shadowBlur": "",
+                "shadowSpred": "",
+                "shadowColor": "",
+                "displayShadow": false,
+                "blurAmount": "",
+                "blurBrightnessAmount": "",
+                "blurFillOpacity": "",
+                "blurIsBackgroundEffect": "",
+                "displayBlur": false,
+                "gridColumnStart": 2,
+                "gridRowStart": 5,
+                "gridColumnEnd": 7,
+                "gridRowEnd": 11,
+                "widthPercent": "50.36%",
+                "heightPercent": "70.50%",
+                "left": "0.15px",
+                "right": "31.62px",
+                "top": "18.88px",
+                "bottom": "-0.00px"
+            }
+        },
+        {
+            "name": "Caminho 113",
+            "instanceName": "caminho113",
+            "originalInstanceName": "caminho113",
+            "elemPath": "component::caminho113",
+            "_id": "85e9bb2f-8cc7-4ca9-88ff-6f38ce01ac60",
+            "layerOrder": 2,
+            "layerOrderPath": "0-2",
+            "query": "",
+            "children":
+            [
+
+            ],
+            "code":
+            {
+
+            },
+            "type": "Path",
+            "subType": "",
+            "tag": "",
+            "props":
+            {
+                "xd":
+                {
+                    "name": "Caminho 113",
+                    "layerOrder": 2,
+                    "layerOrderPath": "0-2",
+                    "guid": "85e9bb2f-8cc7-4ca9-88ff-6f38ce01ac60",
+                    "type": "Path",
+                    "locked": false,
+                    "visible": true,
+                    "rotation": 0,
+                    "opacity": 1,
+                    "boundsInParent":
+                    {
+                        "x": 0.149777412414551,
+                        "y": 3.438315153121948,
+                        "width": 63.8502197265625,
+                        "height": 32.22831726074219
+                    },
+                    "localBounds":
+                    {
+                        "x": 0,
+                        "y": 5,
+                        "width": 63.8502197265625,
+                        "height": 32.22831726074219
+                    },
+                    "globalBounds":
+                    {
+                        "x": 6656.14990234375,
+                        "y": -2580.561767578125,
+                        "width": 63.85009765625,
+                        "height": 32.228271484375
+                    },
+                    "globalDrawBounds":
+                    {
+                        "x": 6656.14990234375,
+                        "y": -2580.561767578125,
+                        "width": 63.85009765625,
+                        "height": 32.228271484375
+                    },
+                    "topLeftInParent":
+                    {
+                        "x": 0.149777412414551,
+                        "y": 3.438315153121948
+                    },
+                    "translation":
+                    {
+                        "x": 0.149777412414551,
+                        "y": -1.561684846878052
+                    },
+                    "localCenterPoint":
+                    {
+                        "x": 31.92510986328125,
+                        "y": 21.114158630371094
+                    },
+                    "fillType": "color",
+                    "fill":
+                    {
+                        "a": 255,
+                        "r": 220,
+                        "g": 231,
+                        "b": 237
+                    },
+                    "fillEnabled": true,
+                    "stroke":
+                    {
+                        "a": 255,
+                        "r": 112,
+                        "g": 112,
+                        "b": 112
+                    },
+                    "strokeWidth": 1,
+                    "strokePosition": "inside",
+                    "strokeEndCaps": "butt",
+                    "strokeEnabled": false,
+                    "pathData": "path-data-e7463073-c5ee-4007-abe5-f08b2a250e61",
+                    "instanceName": "caminho113",
+                    "originalInstanceName": "caminho113",
+                    "elemPath": "component::caminho113",
+                    "x": 0.14990234375,
+                    "y": 3.438232421875
+                },
+                "x": 0.14990234375,
+                "y": 3.438232421875,
+                "position": "absolute",
+                "boxSizing": "content-box",
+                "visible": true,
+                "fixedWidth": true,
+                "fixedHeight": true,
+                "fixedLeft": true,
+                "fixedTop": true,
+                "fixedRight": false,
+                "fixedBottom": false,
+                "width": "63.85px",
+                "height": "32.23px",
+                "rotation": "0.00",
+                "opacity": 1,
+                "cursor": "default",
+                "marginTop": "0.00px",
+                "marginRight": "0.00px",
+                "marginBottom": "0.00px",
+                "marginLeft": "0.00px",
+                "paddingTop": "0.00px",
+                "paddingRight": "0.00px",
+                "paddingBottom": "0.00px",
+                "paddingLeft": "0.00px",
+                "markedForExport": false,
+                "fill": "rgba(220, 231, 237, 1)",
+                "pathData": "path-data-e7463073-c5ee-4007-abe5-f08b2a250e61",
+                "viewBox": "0 5 63.85009765625 32.228271484375",
+                "stroke": "rgba(112, 112, 112, 1)",
+                "strokeStyle": "none",
+                "strokeWidth": "1.00px",
+                "shadowHorizontalSize": "",
+                "shadowVerticalSize": "",
+                "shadowBlur": "",
+                "shadowSpred": "",
+                "shadowColor": "",
+                "displayShadow": false,
+                "blurAmount": "",
+                "blurBrightnessAmount": "",
+                "blurFillOpacity": "",
+                "blurIsBackgroundEffect": "",
+                "displayBlur": false,
+                "gridColumnStart": 2,
+                "gridRowStart": 2,
+                "gridColumnEnd": 12,
+                "gridRowEnd": 9,
+                "widthPercent": "99.77%",
+                "heightPercent": "50.36%",
+                "left": "0.15px",
+                "right": "0.00px",
+                "top": "3.44px",
+                "bottom": "28.33px"
+            }
+        },
+        {
+            "name": "Caminho 112",
+            "instanceName": "caminho112",
+            "originalInstanceName": "caminho112",
+            "elemPath": "component::caminho112",
+            "_id": "ed540d56-28a3-49be-963b-313004da17f4",
+            "layerOrder": 3,
+            "layerOrderPath": "0-3",
+            "query": "",
+            "children":
+            [
+
+            ],
+            "code":
+            {
+
+            },
+            "type": "Path",
+            "subType": "",
+            "tag": "",
+            "props":
+            {
+                "xd":
+                {
+                    "name": "Caminho 112",
+                    "layerOrder": 3,
+                    "layerOrderPath": "0-3",
+                    "guid": "ed540d56-28a3-49be-963b-313004da17f4",
+                    "type": "Path",
+                    "locked": false,
+                    "visible": true,
+                    "rotation": 0,
+                    "opacity": 1,
+                    "boundsInParent":
+                    {
+                        "x": 31.77168846130371,
+                        "y": 18.88035011291504,
+                        "width": 32.22831726074219,
+                        "height": 45.11964797973633
+                    },
+                    "localBounds":
+                    {
+                        "x": 0,
+                        "y": 1,
+                        "width": 32.22831726074219,
+                        "height": 45.11964797973633
+                    },
+                    "globalBounds":
+                    {
+                        "x": 6687.771484375,
+                        "y": -2565.11962890625,
+                        "width": 32.228515625,
+                        "height": 45.11962890625
+                    },
+                    "globalDrawBounds":
+                    {
+                        "x": 6687.771484375,
+                        "y": -2565.11962890625,
+                        "width": 32.228515625,
+                        "height": 45.11962890625
+                    },
+                    "topLeftInParent":
+                    {
+                        "x": 31.77168846130371,
+                        "y": 18.88035011291504
+                    },
+                    "translation":
+                    {
+                        "x": 31.77168846130371,
+                        "y": 17.88035011291504
+                    },
+                    "localCenterPoint":
+                    {
+                        "x": 16.114158630371094,
+                        "y": 23.559823989868164
+                    },
+                    "fillType": "color",
+                    "fill":
+                    {
+                        "a": 255,
+                        "r": 177,
+                        "g": 194,
+                        "b": 204
+                    },
+                    "fillEnabled": true,
+                    "stroke":
+                    {
+                        "a": 255,
+                        "r": 112,
+                        "g": 112,
+                        "b": 112
+                    },
+                    "strokeWidth": 1,
+                    "strokePosition": "inside",
+                    "strokeEndCaps": "butt",
+                    "strokeEnabled": false,
+                    "pathData": "path-data-4a67e0b2-6bcf-4f91-8729-cc7c8bb9890d",
+                    "instanceName": "caminho112",
+                    "originalInstanceName": "caminho112",
+                    "elemPath": "component::caminho112",
+                    "x": 31.771484375,
+                    "y": 18.88037109375
+                },
+                "x": 31.771484375,
+                "y": 18.88037109375,
+                "position": "absolute",
+                "boxSizing": "content-box",
+                "visible": true,
+                "fixedWidth": true,
+                "fixedHeight": true,
+                "fixedLeft": true,
+                "fixedTop": true,
+                "fixedRight": false,
+                "fixedBottom": false,
+                "width": "32.23px",
+                "height": "45.12px",
+                "rotation": "0.00",
+                "opacity": 1,
+                "cursor": "default",
+                "marginTop": "0.00px",
+                "marginRight": "0.00px",
+                "marginBottom": "0.00px",
+                "marginLeft": "0.00px",
+                "paddingTop": "0.00px",
+                "paddingRight": "0.00px",
+                "paddingBottom": "0.00px",
+                "paddingLeft": "0.00px",
+                "markedForExport": false,
+                "fill": "rgba(177, 194, 204, 1)",
+                "pathData": "path-data-4a67e0b2-6bcf-4f91-8729-cc7c8bb9890d",
+                "viewBox": "0 1 32.228515625 45.11962890625",
+                "stroke": "rgba(112, 112, 112, 1)",
+                "strokeStyle": "none",
+                "strokeWidth": "1.00px",
+                "shadowHorizontalSize": "",
+                "shadowVerticalSize": "",
+                "shadowBlur": "",
+                "shadowSpred": "",
+                "shadowColor": "",
+                "displayShadow": false,
+                "blurAmount": "",
+                "blurBrightnessAmount": "",
+                "blurFillOpacity": "",
+                "blurIsBackgroundEffect": "",
+                "displayBlur": false,
+                "gridColumnStart": 5,
+                "gridRowStart": 5,
+                "gridColumnEnd": 13,
+                "gridRowEnd": 11,
+                "widthPercent": "50.36%",
+                "heightPercent": "70.50%",
+                "left": "31.77px",
+                "right": "-0.00px",
+                "top": "18.88px",
+                "bottom": "-0.00px"
+            }
+        },
+        {
+            "name": "Caminho 115",
+            "instanceName": "caminho115",
+            "originalInstanceName": "caminho115",
+            "elemPath": "component::caminho115",
+            "_id": "f0c345da-d41e-4289-80bf-5a8f306eae88",
+            "layerOrder": 4,
+            "layerOrderPath": "0-4",
+            "query": "",
+            "children":
+            [
+
+            ],
+            "code":
+            {
+
+            },
+            "type": "Path",
+            "subType": "",
+            "tag": "",
+            "props":
+            {
+                "xd":
+                {
+                    "name": "Caminho 115",
+                    "layerOrder": 4,
+                    "layerOrderPath": "0-4",
+                    "guid": "f0c345da-d41e-4289-80bf-5a8f306eae88",
+                    "type": "Path",
+                    "locked": false,
+                    "visible": true,
+                    "rotation": 0,
+                    "opacity": 1,
+                    "boundsInParent":
+                    {
+                        "x": 15.9576416015625,
+                        "y": 9.00341796875,
+                        "width": 32.2313232421875,
+                        "height": 20.217529296875
+                    },
+                    "localBounds":
+                    {
+                        "x": -1652.0008544921875,
+                        "y": 2604.727294921875,
+                        "width": 32.2313232421875,
+                        "height": 20.217529296875
+                    },
+                    "globalBounds":
+                    {
+                        "x": 6671.9580078125,
+                        "y": -2574.996337890625,
+                        "width": 32.2314453125,
+                        "height": 20.217529296875
+                    },
+                    "globalDrawBounds":
+                    {
+                        "x": 6671.9580078125,
+                        "y": -2574.996337890625,
+                        "width": 32.2314453125,
+                        "height": 20.217529296875
+                    },
+                    "topLeftInParent":
+                    {
+                        "x": 15.9576416015625,
+                        "y": 9.00341796875
+                    },
+                    "translation":
+                    {
+                        "x": 1667.95849609375,
+                        "y": -2595.723876953125
+                    },
+                    "localCenterPoint":
+                    {
+                        "x": -1635.8851928710938,
+                        "y": 2614.8360595703125
+                    },
+                    "fillType": "color",
+                    "fill":
+                    {
+                        "a": 255,
+                        "r": 126,
+                        "g": 142,
+                        "b": 150
+                    },
+                    "fillEnabled": true,
+                    "stroke":
+                    {
+                        "a": 255,
+                        "r": 112,
+                        "g": 112,
+                        "b": 112
+                    },
+                    "strokeWidth": 1,
+                    "strokePosition": "inside",
+                    "strokeEndCaps": "butt",
+                    "strokeEnabled": false,
+                    "pathData": "path-data-ed3ac9f6-8d7e-4b17-80d8-68ea5023477b",
+                    "instanceName": "caminho115",
+                    "originalInstanceName": "caminho115",
+                    "elemPath": "component::caminho115",
+                    "x": 15.9580078125,
+                    "y": 9.003662109375
+                },
+                "x": 15.9580078125,
+                "y": 9.003662109375,
+                "position": "absolute",
+                "boxSizing": "content-box",
+                "visible": true,
+                "fixedWidth": true,
+                "fixedHeight": true,
+                "fixedLeft": true,
+                "fixedTop": true,
+                "fixedRight": false,
+                "fixedBottom": false,
+                "width": "32.23px",
+                "height": "20.22px",
+                "rotation": "0.00",
+                "opacity": 1,
+                "cursor": "default",
+                "marginTop": "0.00px",
+                "marginRight": "0.00px",
+                "marginBottom": "0.00px",
+                "marginLeft": "0.00px",
+                "paddingTop": "0.00px",
+                "paddingRight": "0.00px",
+                "paddingBottom": "0.00px",
+                "paddingLeft": "0.00px",
+                "markedForExport": false,
+                "fill": "rgba(126, 142, 150, 1)",
+                "pathData": "path-data-ed3ac9f6-8d7e-4b17-80d8-68ea5023477b",
+                "viewBox": "-1652.0008544921875 2604.727294921875 32.2314453125 20.217529296875",
+                "stroke": "rgba(112, 112, 112, 1)",
+                "strokeStyle": "none",
+                "strokeWidth": "1.00px",
+                "shadowHorizontalSize": "",
+                "shadowVerticalSize": "",
+                "shadowBlur": "",
+                "shadowSpred": "",
+                "shadowColor": "",
+                "displayShadow": false,
+                "blurAmount": "",
+                "blurBrightnessAmount": "",
+                "blurFillOpacity": "",
+                "blurIsBackgroundEffect": "",
+                "displayBlur": false,
+                "gridColumnStart": 3,
+                "gridRowStart": 4,
+                "gridColumnEnd": 10,
+                "gridRowEnd": 8,
+                "widthPercent": "50.36%",
+                "heightPercent": "31.59%",
+                "left": "15.96px",
+                "right": "15.81px",
+                "top": "9.00px",
+                "bottom": "34.78px"
+            }
+        },
+        {
+            "name": "Caminho 114",
+            "instanceName": "caminho114",
+            "originalInstanceName": "caminho114",
+            "elemPath": "component::caminho114",
+            "_id": "da7ab745-f1a2-482e-b4b5-20f5c52cee1a",
+            "layerOrder": 5,
+            "layerOrderPath": "0-5",
+            "query": "",
+            "children":
+            [
+
+            ],
+            "code":
+            {
+
+            },
+            "type": "Path",
+            "subType": "",
+            "tag": "",
+            "props":
+            {
+                "xd":
+                {
+                    "name": "Caminho 114",
+                    "layerOrder": 5,
+                    "layerOrderPath": "0-5",
+                    "guid": "da7ab745-f1a2-482e-b4b5-20f5c52cee1a",
+                    "type": "Path",
+                    "locked": false,
+                    "visible": true,
+                    "rotation": 0,
+                    "opacity": 1,
+                    "boundsInParent":
+                    {
+                        "x": 31.972900390625,
+                        "y": 8.972900390625,
+                        "width": 16.115478515625,
+                        "height": 20.247802734375
+                    },
+                    "localBounds":
+                    {
+                        "x": -1646.0009765625,
+                        "y": 2605.717529296875,
+                        "width": 16.115478515625,
+                        "height": 20.247802734375
+                    },
+                    "globalBounds":
+                    {
+                        "x": 6687.97265625,
+                        "y": -2575.027099609375,
+                        "width": 16.115234375,
+                        "height": 20.247802734375
+                    },
+                    "globalDrawBounds":
+                    {
+                        "x": 6687.97265625,
+                        "y": -2575.027099609375,
+                        "width": 16.115234375,
+                        "height": 20.247802734375
+                    },
+                    "topLeftInParent":
+                    {
+                        "x": 31.972900390625,
+                        "y": 8.972900390625
+                    },
+                    "translation":
+                    {
+                        "x": 1677.973876953125,
+                        "y": -2596.74462890625
+                    },
+                    "localCenterPoint":
+                    {
+                        "x": -1637.9432373046875,
+                        "y": 2615.8414306640625
+                    },
+                    "fillType": "color",
+                    "fill":
+                    {
+                        "a": 255,
+                        "r": 177,
+                        "g": 194,
+                        "b": 204
+                    },
+                    "fillEnabled": true,
+                    "stroke":
+                    {
+                        "a": 255,
+                        "r": 112,
+                        "g": 112,
+                        "b": 112
+                    },
+                    "strokeWidth": 1,
+                    "strokePosition": "inside",
+                    "strokeEndCaps": "butt",
+                    "strokeEnabled": false,
+                    "pathData": "path-data-ae9fc045-4098-4778-881d-731177f3ca9c",
+                    "instanceName": "caminho114",
+                    "originalInstanceName": "caminho114",
+                    "elemPath": "component::caminho114",
+                    "x": 31.97265625,
+                    "y": 8.972900390625
+                },
+                "x": 31.97265625,
+                "y": 8.972900390625,
+                "position": "absolute",
+                "boxSizing": "content-box",
+                "visible": true,
+                "fixedWidth": true,
+                "fixedHeight": true,
+                "fixedLeft": true,
+                "fixedTop": true,
+                "fixedRight": false,
+                "fixedBottom": false,
+                "width": "16.12px",
+                "height": "20.25px",
+                "rotation": "0.00",
+                "opacity": 1,
+                "cursor": "default",
+                "marginTop": "0.00px",
+                "marginRight": "0.00px",
+                "marginBottom": "0.00px",
+                "marginLeft": "0.00px",
+                "paddingTop": "0.00px",
+                "paddingRight": "0.00px",
+                "paddingBottom": "0.00px",
+                "paddingLeft": "0.00px",
+                "markedForExport": false,
+                "fill": "rgba(177, 194, 204, 1)",
+                "pathData": "path-data-ae9fc045-4098-4778-881d-731177f3ca9c",
+                "viewBox": "-1646.0009765625 2605.717529296875 16.115234375 20.247802734375",
+                "stroke": "rgba(112, 112, 112, 1)",
+                "strokeStyle": "none",
+                "strokeWidth": "1.00px",
+                "shadowHorizontalSize": "",
+                "shadowVerticalSize": "",
+                "shadowBlur": "",
+                "shadowSpred": "",
+                "shadowColor": "",
+                "displayShadow": false,
+                "blurAmount": "",
+                "blurBrightnessAmount": "",
+                "blurFillOpacity": "",
+                "blurIsBackgroundEffect": "",
+                "displayBlur": false,
+                "gridColumnStart": 6,
+                "gridRowStart": 3,
+                "gridColumnEnd": 9,
+                "gridRowEnd": 7,
+                "widthPercent": "25.19%",
+                "heightPercent": "31.64%",
+                "left": "31.97px",
+                "right": "15.91px",
+                "top": "8.97px",
+                "bottom": "34.78px"
+            }
+        },
+        {
+            "name": "Elipse 2",
+            "instanceName": "elipse2",
+            "originalInstanceName": "elipse2",
+            "elemPath": "component::elipse2",
+            "_id": "668732b1-f95e-4ce6-b9da-e1bf9d44d637",
+            "layerOrder": 6,
+            "layerOrderPath": "0-6",
+            "query": "",
+            "children":
+            [
+
+            ],
+            "code":
+            {
+
+            },
+            "type": "Path",
+            "subType": "",
+            "tag": "",
+            "props":
+            {
+                "xd":
+                {
+                    "name": "Elipse 2",
+                    "layerOrder": 6,
+                    "layerOrderPath": "0-6",
+                    "guid": "668732b1-f95e-4ce6-b9da-e1bf9d44d637",
+                    "type": "Ellipse",
+                    "locked": false,
+                    "visible": true,
+                    "rotation": 0,
+                    "opacity": 1,
+                    "boundsInParent":
+                    {
+                        "x": 16.0289306640625,
+                        "y": -0.000001847743988,
+                        "width": 31.95440101623535,
+                        "height": 19.35016441345215
+                    },
+                    "localBounds":
+                    {
+                        "x": 0,
+                        "y": 0,
+                        "width": 31.95440101623535,
+                        "height": 19.35016441345215
+                    },
+                    "globalBounds":
+                    {
+                        "x": 6672.02880859375,
+                        "y": -2584,
+                        "width": 31.95458984375,
+                        "height": 19.35009765625
+                    },
+                    "globalDrawBounds":
+                    {
+                        "x": 6672.02880859375,
+                        "y": -2584,
+                        "width": 31.95458984375,
+                        "height": 19.35009765625
+                    },
+                    "topLeftInParent":
+                    {
+                        "x": 16.0289306640625,
+                        "y": -0.000001847743988
+                    },
+                    "translation":
+                    {
+                        "x": 16.0289306640625,
+                        "y": -0.000001847743988
+                    },
+                    "localCenterPoint":
+                    {
+                        "x": 15.977200508117676,
+                        "y": 9.675082206726074
+                    },
+                    "fillType": "color",
+                    "fill":
+                    {
+                        "a": 255,
+                        "r": 220,
+                        "g": 231,
+                        "b": 237
+                    },
+                    "fillEnabled": true,
+                    "radiusX": 15.977200508117676,
+                    "radiusY": 9.675082206726074,
+                    "stroke":
+                    {
+                        "a": 255,
+                        "r": 112,
+                        "g": 112,
+                        "b": 112
+                    },
+                    "strokeWidth": 1,
+                    "strokePosition": "inside",
+                    "strokeEndCaps": "butt",
+                    "strokeEnabled": false,
+                    "pathData": "path-data-09cdb8cf-173d-4f86-b686-a1d8e038fda5",
+                    "instanceName": "elipse2",
+                    "originalInstanceName": "elipse2",
+                    "elemPath": "component::elipse2",
+                    "x": 16.02880859375,
+                    "y": 0
+                },
+                "x": 16.02880859375,
+                "y": 0,
+                "position": "absolute",
+                "boxSizing": "content-box",
+                "visible": true,
+                "fixedWidth": true,
+                "fixedHeight": true,
+                "fixedLeft": true,
+                "fixedTop": true,
+                "fixedRight": false,
+                "fixedBottom": false,
+                "width": "31.95px",
+                "height": "19.35px",
+                "rotation": "0.00",
+                "opacity": 1,
+                "cursor": "default",
+                "marginTop": "0.00px",
+                "marginRight": "0.00px",
+                "marginBottom": "0.00px",
+                "marginLeft": "0.00px",
+                "paddingTop": "0.00px",
+                "paddingRight": "0.00px",
+                "paddingBottom": "0.00px",
+                "paddingLeft": "0.00px",
+                "markedForExport": false,
+                "fill": "rgba(220, 231, 237, 1)",
+                "pathData": "path-data-09cdb8cf-173d-4f86-b686-a1d8e038fda5",
+                "viewBox": "0 0 31.95458984375 19.35009765625",
+                "stroke": "rgba(112, 112, 112, 1)",
+                "strokeStyle": "none",
+                "strokeWidth": "1.00px",
+                "shadowHorizontalSize": "",
+                "shadowVerticalSize": "",
+                "shadowBlur": "",
+                "shadowSpred": "",
+                "shadowColor": "",
+                "displayShadow": false,
+                "blurAmount": "",
+                "blurBrightnessAmount": "",
+                "blurFillOpacity": "",
+                "blurIsBackgroundEffect": "",
+                "displayBlur": false,
+                "gridColumnStart": 4,
+                "gridRowStart": 1,
+                "gridColumnEnd": 8,
+                "gridRowEnd": 6,
+                "widthPercent": "49.92%",
+                "heightPercent": "30.23%",
+                "left": "16.03px",
+                "right": "16.02px",
+                "top": "0.00px",
+                "bottom": "44.65px"
+            }
+        }
+    ],
+    "query": "",
+    "code":
+    {
+
+    },
+    "props":
+    {
+        "xd":
+        {
+            "name": "component",
+            "type": "Artboard",
+            "guid": "020b7882-a94c-44b7-8994-0806845e417b",
+            "layerOrder": 0,
+            "layerOrderPath": "0",
+            "main": true,
+            "opacity": 1,
+            "boundsInParent":
+            {
+                "x": 6656,
+                "y": -2584,
+                "width": 64,
+                "height": 64
+            },
+            "localBounds":
+            {
+                "x": 0,
+                "y": 0,
+                "width": 64,
+                "height": 64
+            },
+            "globalBounds":
+            {
+                "x": 6656,
+                "y": -2584,
+                "width": 64,
+                "height": 64
+            },
+            "globalDrawBounds":
+            {
+                "x": 6656,
+                "y": -2584,
+                "width": 64,
+                "height": 64
+            },
+            "topLeftInParent":
+            {
+                "x": 6656,
+                "y": -2584
+            },
+            "translation":
+            {
+                "x": 6656,
+                "y": -2584
+            },
+            "localCenterPoint":
+            {
+                "x": 32,
+                "y": 32
+            },
+            "viewportHeight": null,
+            "fill":
+            {
+                "a": 255,
+                "r": 255,
+                "g": 255,
+                "b": 255
+            },
+            "fillType": "color",
+            "fillEnabled": false,
+            "instanceName": "component",
+            "originalInstanceName": "component",
+            "elemPath": "component",
+            "export":
+            {
+                "html": true,
+                "css": true,
+                "react": false,
+                "litElement": false,
+                "reactNative": false,
+                "webComponent": true,
+                "action": "preview"
+            },
+            "client":
+            {
+                "type": "plugin",
+                "env": "xd",
+                "version": "1.32.pulse"
+            },
+            "user":
+            {
+                "id": "914ce9294e63",
+                "email": "paitoweb@gmail.com",
+                "application":
+                {
+                    "version": "28.6.12.3",
+                    "appLanguage": "pt",
+                    "systemLocale": "pt_BR"
+                }
+            },
+            "x": 0,
+            "y": 0
+        },
+        "x": 0,
+        "y": 0,
+        "position": "absolute",
+        "boxSizing": "content-box",
+        "fixedWidth": true,
+        "fixedHeight": true,
+        "fixedLeft": true,
+        "fixedTop": true,
+        "fixedRight": false,
+        "fixedBottom": false,
+        "width": "64.00px",
+        "height": "64.00px",
+        "rotation": "0.00",
+        "opacity": 1,
+        "cursor": "default",
+        "marginTop": "0.00px",
+        "marginRight": "0.00px",
+        "marginBottom": "0.00px",
+        "marginLeft": "0.00px",
+        "paddingTop": "0.00px",
+        "paddingRight": "0.00px",
+        "paddingBottom": "0.00px",
+        "paddingLeft": "0.00px",
+        "markedForExport": false,
+        "wrap": "wrap",
+        "scroll": "auto",
+        "backgroundColor": "transparent",
+        "contentDirection": "vertical",
+        "contentHorizontalAlign": "left",
+        "contentVerticalAlign": "top",
+        "widthPercent": "100%",
+        "heightPercent": "100%",
+        "left": "0px",
+        "right": "0px",
+        "top": "0px",
+        "bottom": "0px"
+    },
+    "library": "",
+    "customProps":
+    {
+
+    },
+    "binds":
+    {
+
+    },
+    "edits":
+    {
+        "universal":
+        {
+            "component::props::preset": "anchor-left-top",
+            "component::props::followParentEdges": false,
+            "component::props::fixedWidth": true,
+            "component::props::fixedHeight": true,
+            "component::props::fixedTop": true,
+            "component::props::fixedRight": false,
+            "component::props::fixedBottom": false,
+            "component::props::fixedLeft": true,
+            "component::retangulo97::props::preset": "anchor-left-top",
+            "component::retangulo97::props::followParentEdges": false,
+            "component::retangulo97::props::fixedWidth": true,
+            "component::retangulo97::props::fixedHeight": true,
+            "component::retangulo97::props::fixedTop": true,
+            "component::retangulo97::props::fixedRight": false,
+            "component::retangulo97::props::fixedBottom": false,
+            "component::retangulo97::props::fixedLeft": true,
+            "component::caminho104::props::preset": "anchor-left-top",
+            "component::caminho104::props::followParentEdges": false,
+            "component::caminho104::props::fixedWidth": true,
+            "component::caminho104::props::fixedHeight": true,
+            "component::caminho104::props::fixedTop": true,
+            "component::caminho104::props::fixedRight": false,
+            "component::caminho104::props::fixedBottom": false,
+            "component::caminho104::props::fixedLeft": true,
+            "component::caminho113::props::preset": "anchor-left-top",
+            "component::caminho113::props::followParentEdges": false,
+            "component::caminho113::props::fixedWidth": true,
+            "component::caminho113::props::fixedHeight": true,
+            "component::caminho113::props::fixedTop": true,
+            "component::caminho113::props::fixedRight": false,
+            "component::caminho113::props::fixedBottom": false,
+            "component::caminho113::props::fixedLeft": true,
+            "component::caminho112::props::preset": "anchor-left-top",
+            "component::caminho112::props::followParentEdges": false,
+            "component::caminho112::props::fixedWidth": true,
+            "component::caminho112::props::fixedHeight": true,
+            "component::caminho112::props::fixedTop": true,
+            "component::caminho112::props::fixedRight": false,
+            "component::caminho112::props::fixedBottom": false,
+            "component::caminho112::props::fixedLeft": true,
+            "component::caminho115::props::preset": "anchor-left-top",
+            "component::caminho115::props::followParentEdges": false,
+            "component::caminho115::props::fixedWidth": true,
+            "component::caminho115::props::fixedHeight": true,
+            "component::caminho115::props::fixedTop": true,
+            "component::caminho115::props::fixedRight": false,
+            "component::caminho115::props::fixedBottom": false,
+            "component::caminho115::props::fixedLeft": true,
+            "component::caminho114::props::preset": "anchor-left-top",
+            "component::caminho114::props::followParentEdges": false,
+            "component::caminho114::props::fixedWidth": true,
+            "component::caminho114::props::fixedHeight": true,
+            "component::caminho114::props::fixedTop": true,
+            "component::caminho114::props::fixedRight": false,
+            "component::caminho114::props::fixedBottom": false,
+            "component::caminho114::props::fixedLeft": true,
+            "component::elipse2::props::preset": "anchor-left-top",
+            "component::elipse2::props::followParentEdges": false,
+            "component::elipse2::props::fixedWidth": true,
+            "component::elipse2::props::fixedHeight": true,
+            "component::elipse2::props::fixedTop": true,
+            "component::elipse2::props::fixedRight": false,
+            "component::elipse2::props::fixedBottom": false,
+            "component::elipse2::props::fixedLeft": true
+        },
+        "devices":
+        {
+
+        }
+    },
+    "columns":
+    [
+        {
+            "value": "0.15px",
+            "override": ""
+        },
+        {
+            "value": "15.81px",
+            "override": ""
+        },        {
+            "value": "0.07px",
+            "override": ""
+        },
+        {
+            "value": "15.74px",
+            "override": ""
+        },
+        {
+            "value": "0.20px",
+            "override": ""
+        },
+        {
+            "value": "0.41px",
+            "override": ""
+        },
+        {
+            "value": "15.60px",
+            "override": ""
+        },
+        {
+            "value": "0.11px",
+            "override": ""
+        },
+        {
+            "value": "0.10px",
+            "override": ""
+        },
+        {
+            "value": "15.64px",
+            "override": ""
+        },
+        {
+            "value": "0.17px",
+            "override": ""
+        },
+        {
+            "value": "0.00px",
+            "override": ""
+        }
+    ],
+    "rows":
+    [
+        {
+            "value": "3.44px",
+            "override": ""
+        },
+        {
+            "value": "5.53px",
+            "override": ""
+        },        {
+            "value": "0.03px",
+            "override": ""
+        },
+        {
+            "value": "9.88px",
+            "override": ""
+        },
+        {
+            "value": "0.47px",
+            "override": ""
+        },
+        {
+            "value": "9.87px",
+            "override": ""
+        },
+        {
+            "value": "0.00px",
+            "override": ""
+        },
+        {
+            "value": "6.44px",
+            "override": ""
+        },
+        {
+            "value": "28.10px",
+            "override": ""
+        },
+        {
+            "value": "0.23px",
+            "override": ""
+        }
+    ],
+    "export":
+    {
+        "html": true,
+        "css": true,
+        "react": false,
+        "litElement": false,
+        "reactNative": false,
+        "webComponent": true,
+        "action": "preview"
+    },
+    "setup":
+    {
+        "pathExportAsSvg": true
+    },
+    "server":
+    {
+        "version": "1.15.0"
+    },
+    "bootstrapClasses": "\nhtml {\n    height: 100%;\n    width: 100%;\n}\n\nbody {\n    font-family: 'Open Sans', serif;\n    margin: 0;\n    padding: 0;\n    height: 100%;\n    width: 100%;\n    -webkit-font-smoothing: antialiased;\n    overflow: -moz-scrollbars-none;\n    -ms-overflow-style: none;\n}\n",
+    "assets":
+    [
+        {
+            "element": "Path",
+            "type": "vector",
+            "extension": "svg",
+            "name": "Caminho 104",
+            "guid": "8cfc7f90-8b8e-433b-99ed-7377fa98d762",
+            "fileName": "8cfc7f90-8b8e-433b-99ed-7377fa98d762.svg",
+            "pathData": "M 0 1 L 32.22831726074219 17.11415863037109 L 32.22831726074219 46.11964797973633 L 0 30.0054874420166 L 0 1 Z",
+            "visible": true,
+            "width": 32.228515625,
+            "height": 45.11962890625,
+            "x": 6656.14990234375,
+            "y": -2565.11962890625,
+            "opacity": 1
+        },
+        {
+            "element": "Path",
+            "type": "vector",
+            "extension": "svg",
+            "name": "Caminho 113",
+            "guid": "e7463073-c5ee-4007-abe5-f08b2a250e61",
+            "fileName": "e7463073-c5ee-4007-abe5-f08b2a250e61.svg",
+            "pathData": "M 31.92510986328125 5 L 63.8502197265625 21.11415863037109 L 31.92510986328125 37.22831726074219 L 0 21.11415863037109 L 31.92510986328125 5 Z",
+            "visible": true,
+            "width": 63.85009765625,
+            "height": 32.228271484375,
+            "x": 6656.14990234375,
+            "y": -2580.561767578125,
+            "opacity": 1
+        },
+        {
+            "element": "Path",
+            "type": "vector",
+            "extension": "svg",
+            "name": "Caminho 112",
+            "guid": "4a67e0b2-6bcf-4f91-8729-cc7c8bb9890d",
+            "fileName": "4a67e0b2-6bcf-4f91-8729-cc7c8bb9890d.svg",
+            "pathData": "M 32.22831726074219 1 L 0 17.11415863037109 L 0 46.11964797973633 L 32.22831726074219 30.0054874420166 L 32.22831726074219 1 Z",
+            "visible": true,
+            "width": 32.228515625,
+            "height": 45.11962890625,
+            "x": 6687.771484375,
+            "y": -2565.11962890625,
+            "opacity": 1
+        },
+        {
+            "element": "Path",
+            "type": "vector",
+            "extension": "svg",
+            "name": "Caminho 115",
+            "guid": "ed3ac9f6-8d7e-4b17-80d8-68ea5023477b",
+            "fileName": "ed3ac9f6-8d7e-4b17-80d8-68ea5023477b.svg",
+            "pathData": "M -1652.000854492188 2615.2763671875 L -1652.000854492188 2605.606201171875 L -1647.894165039062 2605.606201171875 C -1644.943359375 2603.62841796875 -1640.65625 2605.60693359375 -1635.885009765625 2605.60693359375 C -1631.114013671875 2605.60693359375 -1626.827026367188 2603.62841796875 -1623.876098632812 2605.606201171875 L -1619.76953125 2605.606201171875 L -1619.76953125 2615.2763671875 C -1619.76953125 2620.6171875 -1626.986328125 2624.94482421875 -1635.885009765625 2624.94482421875 C -1644.784057617188 2624.94482421875 -1652.000854492188 2620.6171875 -1652.000854492188 2615.2763671875 Z",
+            "visible": true,
+            "width": 32.2314453125,
+            "height": 20.217529296875,
+            "x": 6671.9580078125,
+            "y": -2574.996337890625,
+            "opacity": 1
+        },
+        {
+            "element": "Path",
+            "type": "vector",
+            "extension": "svg",
+            "name": "Caminho 114",
+            "guid": "ae9fc045-4098-4778-881d-731177f3ca9c",
+            "fileName": "ae9fc045-4098-4778-881d-731177f3ca9c.svg",
+            "pathData": "M -1645.997802734375 2625.96533203125 L -1646.0009765625 2625.96533203125 L -1646.0009765625 2625.9619140625 L -1646.0009765625 2606.62744140625 C -1641.42138671875 2606.62744140625 -1637.046020507812 2604.580078125 -1633.99267578125 2606.62744140625 L -1629.885498046875 2606.62744140625 L -1629.885498046875 2616.29736328125 C -1629.885498046875 2621.627685546875 -1637.11328125 2625.964111328125 -1645.997802734375 2625.96533203125 Z",
+            "visible": true,
+            "width": 16.115234375,
+            "height": 20.247802734375,
+            "x": 6687.97265625,
+            "y": -2575.027099609375,
+            "opacity": 1
+        },
+        {
+            "element": "Ellipse",
+            "type": "vector",
+            "extension": "svg",
+            "name": "Elipse 2",
+            "guid": "09cdb8cf-173d-4f86-b686-a1d8e038fda5",
+            "fileName": "09cdb8cf-173d-4f86-b686-a1d8e038fda5.svg",
+            "pathData": "M 15.97720050811768 0 C 24.8011646270752 0 31.95440101623535 4.331681728363037 31.95440101623535 9.675082206726074 C 31.95440101623535 15.01848220825195 24.8011646270752 19.35016441345215 15.97720050811768 19.35016441345215 C 7.153236389160156 19.35016441345215 0 15.01848220825195 0 9.675082206726074 C 0 4.331681728363037 7.153236389160156 0 15.97720050811768 0 Z",
+            "visible": true,
+            "width": 31.95458984375,
+            "height": 19.35009765625,
+            "x": 6672.02880859375,
+            "y": -2584,
+            "opacity": 1
+        }
+    ]
+}
